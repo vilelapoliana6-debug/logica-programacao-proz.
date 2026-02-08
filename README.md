@@ -1,9 +1,6 @@
 # Exercício de Lógica de Programação - Proz Educação
 
-Este repositório contém a resolução de uma atividade prática sobre operadores lógicos (AND, OR, NOT) desenvolvida durante o curso na Proz Educação.
-
-## 🚀 O Projeto
-O objetivo foi avaliar sentenças lógicas baseadas em variáveis pré-definidas, determinando se o resultado final é Verdadeiro ou Falso.
+Resposta da atividade prática sobre operadores lógicos (verdadeiro ou falso).
 
 ## 📊 Tabela de Resultados
 
